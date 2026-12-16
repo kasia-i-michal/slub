@@ -13,11 +13,7 @@ Static site: Tailwind CSS v4 + a little plain JavaScript. `assets/styles.css` is
 Text-only edits need no rebuild. New Tailwind classes do.
 
 ## To replace
-- [ ] Names, date, city (index.html; search for `Anna`, `Piotr`, `2027`, `Kraków`)
-- [ ] Date also in `data-date`, `<time datetime>` and `assets/slub.ics` (times there are UTC; summer in Poland is UTC+2)
-- [ ] Everything in [square brackets], phone numbers, map links
 - [ ] Form: create one at formspree.io and replace `TWOJ_ID`; send a test
-- [ ] Photo: `assets/zdjecie.svg`
 
 ## Privacy
 GitHub Pages sites are public. `noindex` keeps search engines away but is not a password.
