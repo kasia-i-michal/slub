@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #fcfcf7;
-  --color-sage-light: #dce4d0;
-  --color-sage: #aebd9c;
-  --color-moss: #5b6b4a;
-  --color-butter: #f6e7a8;
-  --color-butter-light: #fbf4d4;
-  --color-cocoa: #43342a;
-  --color-cocoa-soft: #735f50;
+  --color-paper: #fffef9;
+  --color-sage-light: #d8e5d7;
+  --color-sage: #a3b5a4;
+  --color-linen: #dcddd2;
+  --color-moss: #5f7564;
+  --color-champagne: #b39a72;
+  --color-champagne-light: #E9D4B1;
+  --color-taupe: #7A695E;
+  --color-taupe-emphasis: #55473e;
+  --color-espresso: #4A3F39;
   --font-serif: "Lora", Georgia, serif;
   --font-sans: "DM Sans", system-ui, sans-serif;
 }
@@ -26,36 +28,36 @@
 @layer components {
   .section { @apply mx-auto max-w-5xl px-5 py-16 sm:py-24; }
   .title { @apply font-serif text-4xl italic text-balance sm:text-5xl; }
-  .nav-link { @apply border-b-2 border-transparent py-1 hover:border-butter; }
-  .btn { @apply inline-block cursor-pointer rounded-full bg-moss px-8 py-3 font-medium text-paper transition-colors hover:bg-cocoa; }
+  .nav-link { @apply border-b-2 border-transparent py-1 hover:border-champagne; }
+  .btn { @apply inline-block cursor-pointer rounded-full bg-moss px-8 py-3 font-medium text-paper transition-colors hover:bg-taupe-emphasis; }
   .btn-outline { @apply inline-block cursor-pointer rounded-full border border-moss px-6 py-2 text-sm font-medium text-moss transition-colors hover:bg-moss hover:text-paper; }
   .link { @apply underline decoration-sage decoration-2 underline-offset-4 hover:decoration-moss; }
   .card { @apply flex flex-col items-center rounded-t-[10rem] rounded-b-3xl bg-paper px-6 pb-10 pt-14 text-center; }
-  .count { @apply block min-w-16 font-serif text-4xl tabular-nums sm:text-6xl; }
-  .count-label { @apply text-sm text-cocoa-soft; }
+  .count { @apply block text-taupe-emphasis min-w-16 font-serif text-4xl tabular-nums sm:text-6xl; }
+  .count-label { @apply text-sm text-taupe; }
   .label { @apply mb-2 block text-sm font-medium; }
-  .field { @apply w-full rounded-xl border border-sage bg-white px-4 py-3 text-base; }
-  .choice { @apply flex cursor-pointer items-center gap-3 rounded-xl border border-sage bg-white px-4 py-3 has-checked:border-moss has-checked:bg-sage-light; }
+  .field { @apply w-full rounded-xl border border-linen bg-white px-4 py-3 text-base; }
+  .choice { @apply flex cursor-pointer items-center gap-3 rounded-xl border border-linen bg-white px-4 py-3 has-checked:border-moss has-checked:bg-sage-light; }
   .choice input { @apply size-4 accent-moss; }
   .info dt { @apply font-serif text-2xl italic; }
   .info dd { @apply mt-2 leading-relaxed; }
-  .swatch { @apply size-9 rounded-full ring-1 ring-cocoa/15; }
+  .swatch { @apply size-9 rounded-full ring-1 ring-taupe-emphasis/15; }
 
   .arch { border-radius: 999px 999px 1.5rem 1.5rem; }
 
   .timeline { position: relative; }
-  .timeline::before { content: ""; position: absolute; left: 4.25rem; top: .5rem; bottom: .5rem; width: 2px; background: var(--color-sage); }
+  .timeline::before { content: ""; position: absolute; left: 4.25rem; top: .5rem; bottom: .5rem; width: 2px; background: var(--color-linen); }
   .timeline li { @apply relative grid grid-cols-[3.5rem_1fr] gap-8 pb-9 last:pb-0; }
-  .timeline li::after { content: ""; position: absolute; left: calc(4.25rem - 5px); top: .5rem; width: 12px; height: 12px; border-radius: 50%; background: var(--color-butter); border: 2px solid var(--color-moss); }
+  .timeline li::after { content: ""; position: absolute; left: calc(4.25rem - 5px); top: .5rem; width: 12px; height: 12px; border-radius: 50%; background: var(--color-champagne); border: 2px solid var(--color-moss); }
   .timeline time { @apply pt-0.5 text-right font-medium tabular-nums text-moss; }
   .timeline h3 { @apply font-serif text-xl; }
-  .timeline p { @apply text-cocoa-soft; }
+  .timeline p { @apply text-taupe; }
 
-  .faq { @apply border-b border-sage; }
+  .faq { @apply border-b border-linen; }
   .faq summary { @apply flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-serif text-lg; }
   .faq summary::after { content: "+"; @apply text-2xl text-moss transition-transform; }
   .faq[open] summary::after { transform: rotate(45deg); }
-  .faq p { @apply pb-5 text-cocoa-soft; }
+  .faq p { @apply pb-5 text-taupe; }
 
   /* pola tylko dla gości, którzy potwierdzają */
   #formularz .only-yes { display: none; }
@@ -64,7 +66,7 @@
   .branch { transform-origin: bottom center; animation: sway 9s ease-in-out infinite alternate; }
   .branch-right { scale: -1 1; animation-delay: -4s; }
 
-  .rice { position: fixed; top: -20px; z-index: 50; width: 6px; height: 13px; border-radius: 50%; pointer-events: none; animation: fall linear forwards; }
+  .coin { position: fixed; top: -20px; z-index: 50; width: 6px; height: 13px; border-radius: 50%; pointer-events: none; animation: fall linear forwards; }
 }
 
 @keyframes sway { from { rotate: -3deg; } to { rotate: 3deg; } }

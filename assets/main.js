@@ -26,19 +26,19 @@ const timer = setInterval(tick, 1000);
 tick();
 
 // Ryż na szczęście
-const riceButton = document.getElementById('ryz');
+const coinButton = document.getElementById('grosz');
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  riceButton.hidden = false;
-  riceButton.addEventListener('click', () => {
+  coinButton.hidden = false;
+  coinButton.addEventListener('click', () => {
     const colors = ['#fff', '#f6e7a8', '#aebd9c', '#e8c9bd'];
     for (let i = 0; i < 90; i++) {
-      const grain = document.createElement('i');
-      grain.className = 'rice';
-      grain.style.cssText = `left:${Math.random() * 100}vw;background:${colors[i % 4]};box-shadow:0 0 1px #43342a80;` +
+      const coin = document.createElement('i');
+      coin.className = 'coin';
+      coin.style.cssText = `left:${Math.random() * 100}vw;background:${colors[i % 4]};box-shadow:0 0 1px #43342a80;` +
         `animation-duration:${1.8 + Math.random() * 2}s;animation-delay:${Math.random() * .6}s;` +
         `--dx:${Math.random() * 120 - 60}px;--r:${Math.random() * 720}deg`;
-      grain.addEventListener('animationend', () => grain.remove());
-      document.body.append(grain);
+      coin.addEventListener('animationend', () => coin.remove());
+      document.body.append(coin);
     }
   });
 }
