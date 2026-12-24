@@ -4,6 +4,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      const savedTheme = localStorage.getItem('theme');
+      const theme = savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    } catch {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
   <title>Katarzyna i Michał, 10.07.2027</title>
   <meta name="description" content="Zapraszamy na nasz ślub i wesele, 10 lipca 2027 r." />
   <!-- Strona zawiera prywatne dane, więc prosimy wyszukiwarki, żeby jej nie indeksowały. -->
@@ -21,7 +31,7 @@
 
   <!-- ===== MENU ===== -->
   <header class="sticky top-0 z-30 border-b border-moss/15 bg-paper/90 backdrop-blur">
-    <nav class="mx-auto flex max-w-5xl items-center justify-between px-5 py-3" aria-label="Główne menu">
+    <nav class="relative mx-auto flex max-w-5xl items-center justify-between px-5 py-3" aria-label="Główne menu">
       <a href="#start" class="font-serif text-xl italic">K i M</a>
 
       <ul class="hidden gap-7 text-sm md:flex">
@@ -34,15 +44,29 @@
       </ul>
 
       <a href="#rsvp"
-        class="hidden rounded-full bg-moss px-5 py-2 text-sm font-medium text-paper hover:bg-taupe-emphasis md:inline-block">Potwierdź
+        class="menu-cta hidden rounded-full bg-moss px-5 py-2 text-sm font-medium text-paper hover:bg-taupe-emphasis md:inline-block">Potwierdź
         przybycie</a>
+
+      <button type="button" class="theme-toggle cursor-pointer" aria-label="Przełącz na ciemny motyw"
+        title="Zmień motyw">
+        <svg class="theme-toggle-icon theme-toggle-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"
+            fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <svg class="theme-toggle-icon theme-toggle-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 15.1A8.5 8.5 0 0 1 8.9 4a8.5 8.5 0 1 0 11.1 11.1Z" fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linejoin="round" />
+        </svg>
+      </button>
 
       <!-- Menu mobilne: natywne <details> -->
       <details id="menu-mobilne" class="md:hidden">
-        <summary class="cursor-pointer list-none rounded-full border border-moss/40 px-4 py-2 text-sm font-medium">
+        <summary class="mobile-menu-trigger cursor-pointer list-none rounded-full border border-moss/40 px-4 py-2 text-sm font-medium"
+          aria-controls="menu-mobilne-panel">
           Menu
         </summary>
-        <ul class="absolute inset-x-0 top-full border-b border-moss/20 bg-paper px-5 pb-5 pt-2 text-lg shadow-lg">
+        <ul id="menu-mobilne-panel" class="mobile-menu-panel absolute inset-x-0 top-full z-40 grid gap-1 px-3 py-3 text-lg">
           <li><a class="block py-2" href="#plan">Plan dnia</a></li>
           <li><a class="block py-2" href="#miejsca">Miejsca</a></li>
           <li><a class="block py-2" href="#rsvp">Potwierdź przybycie</a></li>
@@ -73,7 +97,7 @@
         <p class="mx-auto max-w-[16rem] text-balance leading-relaxed text-taupe">
           Z radością zapraszamy na nasz ślub
         </p>
-        <h1 class="mt-7 font-serif text-7xl italic leading-[1.05]">
+        <h1 class="mt-7 font-serif text-5xl sm:text-6xl md:text-7xl italic leading-[1.05]">
           <span class="block">Katarzyna</span>
           <span class="block text-3xl not-italic text-moss">&</span>
           <span class="block">Michał</span>
@@ -263,35 +287,104 @@
         </fieldset>
 
         <!-- Widoczne tylko po wybraniu "Będę" (sam CSS) -->
-        <div class="only-yes space-y-6">
-          <label class="block">
-            <span class="label mb-0">Osoby towarzyszące i dzieci</span>
-            <span class="label text-xs opacity-70">Podaj imiona i nazwiska, oddzielając przecinkiem. Jeśli macie
-              zaproszenie imienne, wpisz pozostałe osoby.</span>
-            <input class="field" type="text" name="osoby_towarzyszace" />
-          </label>
-          <label class="block">
-            <span class="label">Menu</span>
-            <select class="field" name="menu">
-              <option>Tradycyjne</option>
-              <option>Wegetariańskie</option>
-              <option>Wegańskie</option>
-              <option>Bezglutenowe</option>
-            </select>
-          </label>
-          <label class="block">
-            <span class="label mb-0">Piosenka, przy której na pewno zatańczysz</span>
-            <span class="label text-xs opacity-70">Nieobowiązkowe, ale jeśli chcesz coś podrzucić to śmiało.</span>
-            <input class="field" type="text" name="piosenka" />
-          </label>
+        <div class="only-yes space-y-6 overflow-visible">
+          <div class="only-yes-inner">
+            <div class="space-y-6">
+              <label class="block">
+                <span class="label mb-0">Osoby towarzyszące i dzieci</span>
+                <span class="label text-xs opacity-70">Podaj imiona i nazwiska, oddzielając przecinkiem. Jeśli macie
+                  zaproszenie imienne, wpisz pozostałe osoby.</span>
+                <input class="field" type="text" name="osoby_towarzyszace" />
+              </label>
+              <label class="block">
+                <span id="menu-label" class="label">Menu</span>
+                <span class="select-wrap">
+                  <select id="menu-native" class="field menu-select menu-select-native" name="menu">
+                    <option>Tradycyjne</option>
+                    <option>Wegetariańskie</option>
+                    <option>Wegańskie</option>
+                    <option>Bezglutenowe</option>
+                  </select>
+                  <span class="menu-picker">
+                    <button type="button" class="menu-picker-trigger" aria-haspopup="menu" aria-expanded="false"
+                      aria-controls="menu-options" aria-labelledby="menu-label menu-picker-selected">
+                      <span id="menu-picker-selected">Tradycyjne</span>
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                          stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                    <span id="menu-options" class="menu-picker-options" role="menu" aria-labelledby="menu-label" hidden>
+                      <button type="button" class="menu-picker-option" role="menuitemradio" aria-checked="true"
+                        data-value="Tradycyjne">
+                        <span class="menu-picker-option-main">
+                          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M6 3v6m-3-6v4a3 3 0 0 0 6 0V3M6 10v11M17 3v18m0-18c-2 2-3 4-3 7h6V3"
+                              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                          <span>Tradycyjne</span>
+                        </span>
+                        <span class="menu-picker-check" aria-hidden="true">✓</span>
+                      </button>
+                      <button type="button" class="menu-picker-option" role="menuitemradio" aria-checked="false"
+                        data-value="Wegetariańskie">
+                        <span class="menu-picker-option-main">
+                          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M20 4C11 4 5 8 5 14a5 5 0 0 0 5 5c6 0 10-6 10-15Z"
+                              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M3 21c3-5 7-8 12-11" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" />
+                          </svg>
+                          <span>Wegetariańskie</span>
+                        </span>
+                        <span class="menu-picker-check" aria-hidden="true">✓</span>
+                      </button>
+                      <button type="button" class="menu-picker-option" role="menuitemradio" aria-checked="false"
+                        data-value="Wegańskie">
+                        <span class="menu-picker-option-main">
+                          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M12 21v-9m0 4c-5 0-8-3-8-8 5 0 8 2 8 7Zm0-1c0-5 3-8 8-8 0 5-2 8-8 8Z"
+                              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                          <span>Wegańskie</span>
+                        </span>
+                        <span class="menu-picker-check" aria-hidden="true">✓</span>
+                      </button>
+                      <button type="button" class="menu-picker-option" role="menuitemradio" aria-checked="false"
+                        data-value="Bezglutenowe">
+                        <span class="menu-picker-option-main">
+                          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M12 21V6m0 4C8 10 6 8 6 5c4 0 6 1 6 5Zm0 4c4 0 6-2 6-5-4 0-6 1-6 5Z"
+                              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="m4 4 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                          </svg>
+                          <span>Bezglutenowe</span>
+                        </span>
+                        <span class="menu-picker-check" aria-hidden="true">✓</span>
+                      </button>
+                    </span>
+                  </span>
+                </span>
+              </label>
+              <label class="block">
+                <span class="label mb-0">Piosenka, przy której na pewno zatańczysz</span>
+                <span class="label text-xs opacity-70">Nieobowiązkowe, ale jeśli chcesz coś podrzucić to śmiało.</span>
+                <input class="field" type="text" name="piosenka" />
+              </label>
+            </div>
+          </div>
         </div>
 
-        <label class="block">
-          <span class="label mb-0">Dodatkowa wiadomość</span>
-          <span class="label text-xs opacity-70">Jeśli chcesz przekazać nam coś dodatkowego (w tym istotne
-            alergie).</span>
-          <textarea class="field" name="wiadomosc" rows="3"></textarea>
-        </label>
+        <div class="additional-message">
+          <div class="additional-message-inner">
+            <label class="block">
+              <span class="label mb-0">Dodatkowa wiadomość</span>
+              <span class="label text-xs opacity-70">Jeśli chcesz przekazać nam coś dodatkowego (w tym istotne
+                alergie).</span>
+              <textarea class="field" name="wiadomosc" rows="3"></textarea>
+            </label>
+          </div>
+        </div>
 
         <p class="hidden text-sm text-taupe">
           Twoje dane wykorzystamy tylko do organizacji wesela. I tak je mamy.
@@ -314,20 +407,20 @@
               Wasz ubiór zupełnie <span class="emphasis">nie musi pasować</span> do kolorów przewodnich, ale jeśli ktoś
               z Was jest zainteresowany, to planujemy użyć poniższych barw w dekoracjach i dodatkach:
               <ul class="mt-4 flex gap-3" aria-label="Kolory przewodnie">
-                <li class="swatch bg-[#aebd9c]" title="szałwiowy">
-                  <span class="sr-only">szałwiowy</span>
+                <li class="swatch" tabindex="0" style="--swatch: #A3B5A4" data-color-name="Szałwia">
+                  <span class="sr-only">Szałwia</span>
                 </li>
-                <li class="swatch bg-[#f0dc8c]" title="maślany">
-                  <span class="sr-only">maślany</span>
+                <li class="swatch" tabindex="0" style="--swatch: #D8E5D7" data-color-name="Mgiełka">
+                  <span class="sr-only">Mgiełka</span>
                 </li>
-                <li class="swatch bg-[#e8c9bd]" title="pudrowy róż">
-                  <span class="sr-only">pudrowy róż</span>
+                <li class="swatch" tabindex="0" style="--swatch: #DCDDD2" data-color-name="Len">
+                  <span class="sr-only">Len</span>
                 </li>
-                <li class="swatch bg-[#b7c7d6]" title="błękit">
-                  <span class="sr-only">błękit</span>
+                <li class="swatch" tabindex="0" style="--swatch: #B39A72" data-color-name="Szampan">
+                  <span class="sr-only">Szampan</span>
                 </li>
-                <li class="swatch bg-[#8a7260]" title="brąz">
-                  <span class="sr-only">brąz</span>
+                <li class="swatch" tabindex="0" style="--swatch: #7A695E" data-color-name="Taupe">
+                  <span class="sr-only">Taupe</span>
                 </li>
               </ul>
             </dd>
@@ -420,43 +513,46 @@
     <section id="pytania" class="section max-w-2xl">
       <h2 class="title text-center">Częste pytania</h2>
       <div class="mt-8">
-        <details class="faq" name="faq">
+        <details class="faq">
           <summary>Czy mogę przyjść z osobą towarzyszącą?</summary>
-          <p>
-            Tak, jeśli jest wymieniona na zaproszeniu. W razie wątpliwości
-            zadzwoń do nas.
-          </p>
+          <div class="faq-answer">
+            <p>Tak, jeśli jest wymieniona na zaproszeniu. W razie wątpliwości zadzwoń do nas.</p>
+          </div>
         </details>
-        <details class="faq" name="faq">
+        <details class="faq hidden">
           <summary>Czy dzieci są zaproszone?</summary>
-          <p>Tak, jak najbardziej.</p>
+          <div class="faq-answer">
+            <p>Tak, jak najbardziej.</p>
+          </div>
         </details>
-        <details class="faq" name="faq">
+        <details class="faq">
           <summary>Czy można robić zdjęcia w kościele?</summary>
-          <p>
-            Prosimy, żeby w trakcie liturgii schować telefony. Zdjęcia zrobi
-            fotograf.
-          </p>
+          <div class="faq-answer">
+            <p>Prosimy, żeby w trakcie liturgii schować telefony. Zdjęcia zrobi fotograf.</p>
+          </div>
         </details>
-        <details class="faq hidden" name="faq">
+        <details class="faq hidden">
           <summary>Gdzie wrzucić zdjęcia z wesela?</summary>
-          <p>Do wspólnego albumu: [link tu będzie].</p>
+          <div class="faq-answer">
+            <p>Do wspólnego albumu: [link tu będzie].</p>
+          </div>
         </details>
-        <details class="faq hidden" name="faq">
+        <details class="faq hidden">
           <summary>Co jeszcze poprawić na stronie?</summary>
-          <p>Dużo:
-          <ul class="mt-2 list-disc pl-5">
-            <li>Wszystko</li>
-            <li>Kolory zalecane (helpery po najechaniu)</li>
-            <li>Tę listę rozwijaną</li>
-            <li>Treść RSVP (formularz i animacje)</li>
-            <li>Zdjęcie w sekcji "O nas"</li>
-            <li>Ogólnie animacje do wszystkiego</li>
-            <li>Wywalić ten ryż dęty i napisać żeby pieniędzmi tez nie rzucali bo trzeba zbierać</li>
-            <li>Ciemny motyw</li>
-            <li>Plan dnia</li>
-          </ul>
-          </p>
+          <div class="faq-answer">
+            <p>Dużo:</p>
+            <ul class="mt-2 list-disc pl-5">
+              <li>Wszystko</li>
+              <li>Kolory zalecane (helpery po najechaniu)</li>
+              <li>Tę listę rozwijaną</li>
+              <li>Treść RSVP (formularz i animacje)</li>
+              <li>Zdjęcie w sekcji "O nas"</li>
+              <li>Ogólnie animacje do wszystkiego</li>
+              <li>Wywalić ten ryż dęty i napisać żeby pieniędzmi tez nie rzucali bo trzeba zbierać</li>
+              <li>Ciemny motyw</li>
+              <li>Plan dnia</li>
+            </ul>
+          </div>
         </details>
       </div>
     </section>
