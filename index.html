@@ -1,573 +1,501 @@
 <!doctype html>
 <html lang="pl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Katarzyna i Michał, 10.07.2027</title>
-    <meta
-      name="description"
-      content="Zapraszamy na nasz ślub i wesele, 10 lipca 2027 r."
-    />
-    <!-- Strona zawiera prywatne dane, więc prosimy wyszukiwarki, żeby jej nie indeksowały. -->
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#d8e5d7" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css" />
-    <script src="assets/main.js" defer></script>
-  </head>
-  <body class="bg-paper font-sans text-espresso antialiased">
-    <a
-      href="#tresc"
-      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-paper focus:px-4 focus:py-2"
-      >Przejdź do treści</a
-    >
 
-    <!-- ===== MENU ===== -->
-    <header
-      class="sticky top-0 z-30 border-b border-moss/15 bg-paper/90 backdrop-blur"
-    >
-      <nav
-        class="mx-auto flex max-w-5xl items-center justify-between px-5 py-3"
-        aria-label="Główne menu"
-      >
-        <a href="#start" class="font-serif text-xl italic">K i M</a>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Katarzyna i Michał, 10.07.2027</title>
+  <meta name="description" content="Zapraszamy na nasz ślub i wesele, 10 lipca 2027 r." />
+  <!-- Strona zawiera prywatne dane, więc prosimy wyszukiwarki, żeby jej nie indeksowały. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#d8e5d7" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="assets/main.js" defer></script>
+</head>
 
-        <ul class="hidden gap-7 text-sm md:flex">
-          <li><a class="nav-link" href="#plan">Plan dnia</a></li>
-          <li><a class="nav-link" href="#miejsca">Miejsca</a></li>
-          <li><a class="nav-link" href="#informacje">Informacje</a></li>
-          <li><a class="nav-link" href="#historia">O nas</a></li>
-          <li><a class="nav-link" href="#pytania">Pytania</a></li>
-          <li><a class="nav-link" href="#kontakt">Kontakt</a></li>
+<body class="bg-paper font-sans text-espresso antialiased">
+  <a href="#tresc"
+    class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-paper focus:px-4 focus:py-2">Przejdź
+    do treści</a>
+
+  <!-- ===== MENU ===== -->
+  <header class="sticky top-0 z-30 border-b border-moss/15 bg-paper/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-5xl items-center justify-between px-5 py-3" aria-label="Główne menu">
+      <a href="#start" class="font-serif text-xl italic">K i M</a>
+
+      <ul class="hidden gap-7 text-sm md:flex">
+        <li><a class="nav-link" href="#plan">Plan dnia</a></li>
+        <li><a class="nav-link" href="#miejsca">Miejsca</a></li>
+        <li><a class="nav-link" href="#informacje">Informacje</a></li>
+        <li><a class="nav-link" href="#historia">O nas</a></li>
+        <li><a class="nav-link" href="#pytania">Pytania</a></li>
+        <li><a class="nav-link" href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <a href="#rsvp"
+        class="hidden rounded-full bg-moss px-5 py-2 text-sm font-medium text-paper hover:bg-taupe-emphasis md:inline-block">Potwierdź
+        przybycie</a>
+
+      <!-- Menu mobilne: natywne <details> -->
+      <details id="menu-mobilne" class="md:hidden">
+        <summary class="cursor-pointer list-none rounded-full border border-moss/40 px-4 py-2 text-sm font-medium">
+          Menu
+        </summary>
+        <ul class="absolute inset-x-0 top-full border-b border-moss/20 bg-paper px-5 pb-5 pt-2 text-lg shadow-lg">
+          <li><a class="block py-2" href="#plan">Plan dnia</a></li>
+          <li><a class="block py-2" href="#miejsca">Miejsca</a></li>
+          <li><a class="block py-2" href="#rsvp">Potwierdź przybycie</a></li>
+          <li><a class="block py-2" href="#informacje">Informacje</a></li>
+          <li><a class="block py-2" href="#historia">O nas</a></li>
+          <li><a class="block py-2" href="#pytania">Pytania</a></li>
+          <li><a class="block py-2" href="#kontakt">Kontakt</a></li>
         </ul>
+      </details>
+    </nav>
+  </header>
 
-        <a
-          href="#rsvp"
-          class="hidden rounded-full bg-moss px-5 py-2 text-sm font-medium text-paper hover:bg-taupe-emphasis md:inline-block"
-          >Potwierdź przybycie</a
-        >
+  <main id="tresc">
+    <!-- ===== STRONA GŁÓWNA ===== -->
+    <section id="start" class="relative overflow-hidden bg-sage-light px-5 py-12 sm:py-20">
+      <!-- gałązki -->
+      <svg class="branch pointer-events-none absolute -left-10 top-6 w-40 text-moss/60 sm:left-6 sm:w-56 lg:left-[8%]"
+        viewBox="0 0 200 320" aria-hidden="true">
+        <use href="#galazka" />
+      </svg>
+      <svg
+        class="branch branch-right pointer-events-none absolute -right-10 bottom-0 w-40 text-moss/60 sm:right-6 sm:w-56 lg:right-[8%]"
+        viewBox="0 0 200 320" aria-hidden="true">
+        <use href="#galazka" />
+      </svg>
 
-        <!-- Menu mobilne: natywne <details> -->
-        <details id="menu-mobilne" class="md:hidden">
-          <summary
-            class="cursor-pointer list-none rounded-full border border-moss/40 px-4 py-2 text-sm font-medium"
-          >
-            Menu
-          </summary>
-          <ul
-            class="absolute inset-x-0 top-full border-b border-moss/20 bg-paper px-5 pb-5 pt-2 text-lg shadow-lg"
-          >
-            <li><a class="block py-2" href="#plan">Plan dnia</a></li>
-            <li><a class="block py-2" href="#miejsca">Miejsca</a></li>
-            <li><a class="block py-2" href="#rsvp">Potwierdź przybycie</a></li>
-            <li><a class="block py-2" href="#informacje">Informacje</a></li>
-            <li><a class="block py-2" href="#historia">O nas</a></li>
-            <li><a class="block py-2" href="#pytania">Pytania</a></li>
-            <li><a class="block py-2" href="#kontakt">Kontakt</a></li>
-          </ul>
-        </details>
-      </nav>
-    </header>
-
-    <main id="tresc">
-      <!-- ===== STRONA GŁÓWNA ===== -->
-      <section
-        id="start"
-        class="relative overflow-hidden bg-sage-light px-5 py-12 sm:py-20"
-      >
-        <!-- gałązki -->
-        <svg
-          class="branch pointer-events-none absolute -left-10 top-6 w-40 text-moss/60 sm:left-6 sm:w-56 lg:left-[8%]"
-          viewBox="0 0 200 320"
-          aria-hidden="true"
-        >
-          <use href="#galazka" />
-        </svg>
-        <svg
-          class="branch branch-right pointer-events-none absolute -right-10 bottom-0 w-40 text-moss/60 sm:right-6 sm:w-56 lg:right-[8%]"
-          viewBox="0 0 200 320"
-          aria-hidden="true"
-        >
-          <use href="#galazka" />
-        </svg>
-
-        <div
-          class="arch relative mx-auto max-w-md bg-paper px-6 pb-12 pt-24 text-center sm:pt-28"
-        >
-          <p
-            class="mx-auto max-w-[16rem] text-balance leading-relaxed text-taupe"
-          >
-            Z radością zapraszamy na nasz ślub
-          </p>
-          <h1 class="mt-7 font-serif text-7xl italic leading-[1.05]">
-            <span class="block">Katarzyna</span>
-            <span class="block text-3xl not-italic text-moss">&</span>
-            <span class="block">Michał</span>
-          </h1>
-          <p class="mt-8 font-serif text-2xl">
-            <time datetime="2027-07-10T14:30:00+02:00">10 lipca 2027</time>
-          </p>
-          <p class="mt-1 text-taupe">sobota, godz. 14:30, Wrocław</p>
-          <div class="mt-8 flex flex-col items-center gap-3">
-            <a href="#rsvp" class="btn">Potwierdź przybycie</a>
-            <a href="assets/slub.ics" download class="link"
-              >Dodaj do kalendarza</a
-            >
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== ODLICZANIE ===== -->
-      <section
-        class="bg-champagne-light px-5 py-10 text-center"
-        aria-labelledby="odliczanie-tytul"
-      >
-        <h2 id="odliczanie-tytul" class="font-serif text-2xl italic">
-          Do ślubu zostało
-        </h2>
-        <div
-          id="odliczanie"
-          data-date="2027-07-10T14:30:00+02:00"
-          class="mt-4 flex justify-center gap-5 sm:gap-12"
-          role="timer"
-        >
-          <div>
-            <span class="count" data-unit="d">–</span
-            ><span class="count-label">dni</span>
-          </div>
-          <div>
-            <span class="count" data-unit="h">–</span
-            ><span class="count-label">godzin</span>
-          </div>
-          <div>
-            <span class="count" data-unit="m">–</span
-            ><span class="count-label">minut</span>
-          </div>
-          <div>
-            <span class="count" data-unit="s">–</span
-            ><span class="count-label">sekund</span>
-          </div>
-        </div>
-        <noscript><p>Widzimy się 10.07.2027 o 14:30.</p></noscript>
-      </section>
-
-      <!-- ===== POWITANIE ===== -->
-      <section class="section max-w-2xl text-center">
-        <h2 class="title">Kochani!</h2>
-        <p class="mt-6 text-lg leading-relaxed text-pretty">
-          W lipcu rozpoczniemy nasze wspólne życie i chcemy, żebyście byli z nami 
-          w tym dniu, najpierw obecni przy sakramencie, a potem na weselu. 
-          Poniżej znajdziecie wszystko, co warto wiedzieć.
+      <div class="arch relative mx-auto max-w-md bg-paper px-6 pb-12 pt-24 text-center sm:pt-28">
+        <p class="mx-auto max-w-[16rem] text-balance leading-relaxed text-taupe">
+          Z radością zapraszamy na nasz ślub
         </p>
-      </section>
-
-      <!-- ===== PLAN DNIA ===== -->
-      <section id="plan" class="section max-w-2xl">
-        <h2 class="title text-center">Plan dnia</h2>
-        <ol class="timeline mt-10">
-          <li>
-            <time>14:30</time>
-            <div>
-              <h3>Msza i ślub</h3>
-              <p>Kościół pw. Miłosierdzia Bożego. Warto przyjść 15 minut wcześniej.</p>
-            </div>
-          </li>
-          <li>
-            <time>~15:45</time>
-            <div>
-              <h3>Życzenia przed kościołem</h3>
-              <p>Goście weselni będą mogli złożyć życzenia podczas przyjęcia.</p>
-              <button type="button" id="grosz" class="hidden btn-outline mt-3" hidden>
-                Rzuć groszem na próbę
-              </button>
-            </div>
-          </li>
-          <li>
-            <time>~16:00</time>
-            <div>
-              <h3>Przejazd do sali weselnej</h3>
-              <p>Około 30 minut drogi.</p>
-            </div>
-          </li>
-          <li>
-            <time>--:--</time>
-            <div>
-              <h3>Powitanie chlebem i solą</h3>
-              <p>Toast za młodą parę i obiad.</p>
-            </div>
-          </li>
-          <li>
-            <time>--:--</time>
-            <div>
-              <h3>Obiad</h3>
-              <p>Po posiłku będzie czas na życzenia.</p>
-            </div>
-          </li>
-          <li>
-            <time>--:--</time>
-            <div>
-              <h3>Pierwszy taniec</h3>
-              <p>A potem parkiet jest Wasz.</p>
-            </div>
-          </li>
-          <li>
-            <time>--:--</time>
-            <div>
-              <h3>Tort weselny</h3>
-              <p>Na pewno będzie dobry.</p>
-            </div>
-          </li>
-          <li>
-            <time>~00:00</time>
-            <div>
-              <h3>Oczepiny</h3>
-              <p>Coś wymyślimy do tego czasu.</p>
-            </div>
-          </li>
-          <li>
-            <time>04:00</time>
-            <div>
-              <h3>Koniec zabawy</h3>
-              <p>Dla najwytrwalszych przewidziana nagroda.</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <!-- ===== MIEJSCA ===== -->
-      <section id="miejsca" class="bg-sage-light">
-        <div class="section">
-          <h2 class="title text-center">Gdzie się spotkamy</h2>
-          <div class="mt-10 grid gap-6 md:grid-cols-2">
-            <article class="card">
-              <svg
-                class="h-20 w-20 text-moss"
-                viewBox="0 0 64 64"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path
-                  d="M32 4v10M28 8h8M22 28l10-14 10 14v30H22zM22 38l-12 9v11h12M42 38l12 9v11H42M28 58V48a4 4 0 0 1 8 0v10"
-                />
-                <circle cx="32" cy="32" r="4" />
-              </svg>
-              <h3 class="mt-4 font-serif text-3xl italic">
-                Eucharystia
-              </h3>
-              <p class="mt-3 text-lg">Kościół pw. Miłosierdzia Bożego</p>
-              <p class="text-taupe">ul. Bajana 47a<br />54-129 Wrocław</p>
-              <p class="mt-3">Parking: dokoła kościoła</p>
-              <a
-                class="btn-outline mt-6"
-                target="_blank"
-                rel="noopener"
-                href="https://maps.app.goo.gl/jyMRhzaMWBjnVxnZ6"
-                >Pokaż na mapie</a
-              >
-            </article>
-            <article class="card">
-              <svg
-                class="h-20 w-20 text-moss"
-                viewBox="0 0 64 64"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path
-                  d="M12 8h14l-1 14a6 6 0 0 1-12 0zM19 28v26M11 56h16M38 8h14l-1 14a6 6 0 0 1-12 0zM45 28v26M37 56h16M13 18h12M39 18h12"
-                />
-              </svg>
-              <h3 class="mt-4 font-serif text-3xl italic">Wesele</h3>
-              <p class="mt-3 text-lg">Restauracja <i>Jarzębina</i></p>
-              <p class="text-taupe">
-                Borowa 101<br />51-361 Wilczyce (k. Wrocławia)
-              </p>
-              <p class="mt-3">Parking: na miejscu</p>
-              <a
-                class="btn-outline mt-6"
-                target="_blank"
-                rel="noopener"
-                href="https://maps.app.goo.gl/X77JFNg3aegnmeZG8"
-                >Pokaż na mapie</a
-              >
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== RSVP ===== -->
-      <section id="rsvp" class="section max-w-xl">
-        <h2 class="title text-center">Czy będziesz z nami?</h2>
-        <p class="mt-4 text-center text-taupe">
-          Daj nam znać do <strong class="text-taupe-emphasis">30.04.2027</strong>.
+        <h1 class="mt-7 font-serif text-7xl italic leading-[1.05]">
+          <span class="block">Katarzyna</span>
+          <span class="block text-3xl not-italic text-moss">&</span>
+          <span class="block">Michał</span>
+        </h1>
+        <p class="mt-8 font-serif text-2xl">
+          <time datetime="2027-07-10T14:30:00+02:00">10 lipca 2027</time>
         </p>
+        <p class="mt-1 text-taupe">sobota, godz. 14:30, Wrocław</p>
+        <div class="mt-8 flex flex-col items-center gap-3">
+          <a href="#rsvp" class="btn">Potwierdź przybycie</a>
+          <a href="assets/slub.ics" download class="link">Dodaj do kalendarza</a>
+        </div>
+      </div>
+    </section>
 
-        <!-- Załóż darmowy formularz na formspree.io i wklej swój identyfikator zamiast TWOJ_ID -->
-        <form
-          id="formularz"
-          class="mt-10 space-y-6"
-          action="https://formspree.io/f/xoewnpwz"
-          method="POST"
-        >
-          <input
-            type="hidden"
-            name="_subject"
-            value="Potwierdzenie przybycia na wesele"
-          />
-          <label class="block">
-            <span class="label">Imię i nazwisko</span>
-            <input
-              class="field"
-              type="text"
-              name="imie_i_nazwisko"
-              autocomplete="name"
-              required
-            />
-          </label>
+    <!-- ===== ODLICZANIE ===== -->
+    <section class="bg-champagne-light px-5 py-10 text-center" aria-labelledby="odliczanie-tytul">
+      <h2 id="odliczanie-tytul" class="font-serif text-2xl italic">
+        Do ślubu zostało
+      </h2>
+      <div id="odliczanie" data-date="2027-07-10T14:30:00+02:00" class="mt-4 flex justify-center gap-5 sm:gap-12"
+        role="timer">
+        <div>
+          <span class="count" data-unit="d">–</span><span class="count-label">dni</span>
+        </div>
+        <div>
+          <span class="count" data-unit="h">–</span><span class="count-label">godzin</span>
+        </div>
+        <div>
+          <span class="count" data-unit="m">–</span><span class="count-label">minut</span>
+        </div>
+        <div>
+          <span class="count" data-unit="s">–</span><span class="count-label">sekund</span>
+        </div>
+      </div>
+      <noscript>
+        <p>Widzimy się 10.07.2027 o 14:30.</p>
+      </noscript>
+    </section>
 
-          <fieldset>
-            <legend class="label">Twoja odpowiedź</legend>
-            <div class="grid gap-3 sm:grid-cols-2">
-              <label class="choice"
-                ><input type="radio" name="obecnosc" value="tak" required />
-                Będę</label
-              >
-              <label class="choice"
-                ><input type="radio" name="obecnosc" value="nie" /> Niestety nie
-                dam rady</label
-              >
-            </div>
-          </fieldset>
+    <!-- ===== POWITANIE ===== -->
+    <section class="section max-w-2xl text-center">
+      <h2 class="title">Kochani!</h2>
+      <p class="mt-6 text-lg leading-relaxed text-pretty">
+        W lipcu rozpoczniemy nasze wspólne życie i chcemy, żebyście byli z nami
+        w tym dniu, najpierw obecni przy sakramencie, a potem na weselu.
+        Poniżej znajdziecie wszystko, co warto wiedzieć.
+      </p>
+    </section>
 
-          <!-- Widoczne tylko po wybraniu "Będę" (sam CSS) -->
-          <div class="only-yes space-y-6">
-            <label class="block">
-              <span class="label"
-                >Osoby towarzyszące i dzieci (imiona i nazwiska)</span
-              >
-              <input class="field" type="text" name="osoby_towarzyszace" />
-            </label>
-            <label class="block">
-              <span class="label">Menu</span>
-              <select class="field" name="menu">
-                <option>Tradycyjne</option>
-                <option disabled>Wegetariańskie</option>
-                <option disabled>Wegańskie</option>
-                <option disabled>Bezglutenowe</option>
-                <option>Żadne (polecamy)</option>
-              </select>
-            </label>
-            <label class="block">
-              <span class="label"
-                >Piosenka, przy której na pewno zatańczysz</span
-              >
-              <input class="field" type="text" name="piosenka" />
-            </label>
+    <!-- ===== PLAN DNIA ===== -->
+    <section id="plan" class="section max-w-2xl">
+      <h2 class="title text-center">Plan dnia</h2>
+      <ol class="timeline mt-10">
+        <li>
+          <time>14:30</time>
+          <div>
+            <h3>Msza i ślub</h3>
+            <p>Kościół pw. Miłosierdzia Bożego. Warto przyjść 15 minut wcześniej.</p>
           </div>
+        </li>
+        <li>
+          <time>~15:45</time>
+          <div>
+            <h3>Życzenia przed kościołem</h3>
+            <p>Goście weselni będą mogli złożyć życzenia podczas przyjęcia.</p>
+            <button type="button" id="grosz" class="hidden btn-outline mt-3" hidden>
+              Rzuć groszem na próbę
+            </button>
+          </div>
+        </li>
+        <li>
+          <time>~16:00</time>
+          <div>
+            <h3>Przejazd do sali weselnej</h3>
+            <p>Około 30 minut drogi.</p>
+          </div>
+        </li>
+        <li>
+          <time>--:--</time>
+          <div>
+            <h3>Powitanie chlebem i solą</h3>
+            <p>Toast za młodą parę i obiad.</p>
+          </div>
+        </li>
+        <li>
+          <time>--:--</time>
+          <div>
+            <h3>Obiad</h3>
+            <p>Po posiłku będzie czas na życzenia.</p>
+          </div>
+        </li>
+        <li>
+          <time>--:--</time>
+          <div>
+            <h3>Pierwszy taniec</h3>
+            <p>A potem parkiet jest Wasz.</p>
+          </div>
+        </li>
+        <li>
+          <time>--:--</time>
+          <div>
+            <h3>Tort weselny</h3>
+            <p>Na pewno będzie dobry.</p>
+          </div>
+        </li>
+        <li>
+          <time>~00:00</time>
+          <div>
+            <h3>Oczepiny</h3>
+            <p>Coś wymyślimy do tego czasu.</p>
+          </div>
+        </li>
+        <li>
+          <time>04:00</time>
+          <div>
+            <h3>Koniec zabawy</h3>
+            <p>Dla najwytrwalszych przewidziana nagroda.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
+    <!-- ===== MIEJSCA ===== -->
+    <section id="miejsca" class="bg-sage-light">
+      <div class="section">
+        <h2 class="title text-center">Gdzie się spotkamy</h2>
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <article class="card">
+            <svg class="h-20 w-20 text-moss" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M32 4v10M28 8h8M22 28l10-14 10 14v30H22zM22 38l-12 9v11h12M42 38l12 9v11H42M28 58V48a4 4 0 0 1 8 0v10" />
+              <circle cx="32" cy="32" r="4" />
+            </svg>
+            <h3 class="mt-4 font-serif text-3xl italic">
+              Eucharystia
+            </h3>
+            <p class="mt-3 text-lg">Kościół pw. Miłosierdzia Bożego</p>
+            <p class="text-taupe">ul. Bajana 47a<br />54-129 Wrocław</p>
+            <p class="mt-3">Parking: dokoła kościoła</p>
+            <a class="btn-outline mt-6" target="_blank" rel="noopener"
+              href="https://maps.app.goo.gl/jyMRhzaMWBjnVxnZ6">Pokaż na mapie</a>
+          </article>
+          <article class="card">
+            <svg class="h-20 w-20 text-moss" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M12 8h14l-1 14a6 6 0 0 1-12 0zM19 28v26M11 56h16M38 8h14l-1 14a6 6 0 0 1-12 0zM45 28v26M37 56h16M13 18h12M39 18h12" />
+            </svg>
+            <h3 class="mt-4 font-serif text-3xl italic">Wesele</h3>
+            <p class="mt-3 text-lg">Restauracja <i>Jarzębina</i></p>
+            <p class="text-taupe">
+              Borowa 101<br />51-361 Wilczyce (k. Wrocławia)
+            </p>
+            <p class="mt-3">Parking: na miejscu</p>
+            <a class="btn-outline mt-6" target="_blank" rel="noopener"
+              href="https://maps.app.goo.gl/X77JFNg3aegnmeZG8">Pokaż na mapie</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RSVP ===== -->
+    <section id="rsvp" class="section max-w-xl">
+      <h2 class="title text-center">Czy będziesz z nami?</h2>
+      <p class="mt-4 text-center text-taupe">
+        Daj nam znać do <strong class="text-taupe-emphasis">30.04.2027</strong>.
+      </p>
+
+      <!-- Załóż darmowy formularz na formspree.io i wklej swój identyfikator zamiast TWOJ_ID -->
+      <form id="formularz" class="mt-10 space-y-6" action="https://formspree.io/f/xoewnpwz" method="POST">
+        <input type="hidden" name="_subject" value="Potwierdzenie przybycia na wesele" />
+        <label class="block">
+          <span class="label">Imię i nazwisko</span>
+          <input class="field" type="text" name="imie_i_nazwisko" autocomplete="name" required />
+        </label>
+
+        <fieldset>
+          <legend class="label">Twoja odpowiedź</legend>
+          <div class="grid gap-3 sm:grid-cols-2">
+            <label class="choice"><input type="radio" name="obecnosc" value="tak" required />
+              Będę</label>
+            <label class="choice"><input type="radio" name="obecnosc" value="nie" /> Niestety nie
+              dam rady</label>
+          </div>
+        </fieldset>
+
+        <!-- Widoczne tylko po wybraniu "Będę" (sam CSS) -->
+        <div class="only-yes space-y-6">
           <label class="block">
-            <span class="label">Wiadomość dla nas (lub ewentualne alergie)</span>
-            <textarea class="field" name="wiadomosc" rows="3"></textarea>
+            <span class="label mb-0">Osoby towarzyszące i dzieci</span>
+            <span class="label text-xs opacity-70">Podaj imiona i nazwiska, oddzielając przecinkiem. Jeśli macie
+              zaproszenie imienne, wpisz pozostałe osoby.</span>
+            <input class="field" type="text" name="osoby_towarzyszace" />
           </label>
+          <label class="block">
+            <span class="label">Menu</span>
+            <select class="field" name="menu">
+              <option>Tradycyjne</option>
+              <option>Wegetariańskie</option>
+              <option>Wegańskie</option>
+              <option>Bezglutenowe</option>
+            </select>
+          </label>
+          <label class="block">
+            <span class="label mb-0">Piosenka, przy której na pewno zatańczysz</span>
+            <span class="label text-xs opacity-70">Nieobowiązkowe, ale jeśli chcesz coś podrzucić to śmiało.</span>
+            <input class="field" type="text" name="piosenka" />
+          </label>
+        </div>
 
-          <p class="hidden text-sm text-taupe">
-            Twoje dane wykorzystamy tylko do organizacji wesela. I tak je mamy.
-          </p>
-          <button type="submit" class="btn w-full">Wyślij odpowiedź</button>
-          <p id="status" class="text-center font-medium" role="status"></p>
-        </form>
-      </section>
+        <label class="block">
+          <span class="label mb-0">Dodatkowa wiadomość</span>
+          <span class="label text-xs opacity-70">Jeśli chcesz przekazać nam coś dodatkowego (w tym istotne
+            alergie).</span>
+          <textarea class="field" name="wiadomosc" rows="3"></textarea>
+        </label>
 
-      <!-- ===== INFORMACJE ===== -->
-      <section id="informacje" class="bg-champagne-light">
-        <div class="section">
-          <h2 class="title text-center">Warto wiedzieć</h2>
-          <dl class="mt-12 grid gap-x-12 gap-y-10 md:grid-cols-2">
+        <p class="hidden text-sm text-taupe">
+          Twoje dane wykorzystamy tylko do organizacji wesela. I tak je mamy.
+        </p>
+        <button type="submit" class="btn w-full">Wyślij odpowiedź</button>
+        <p id="status" class="text-center font-medium" role="status"></p>
+      </form>
+    </section>
+
+    <!-- ===== INFORMACJE ===== -->
+    <section id="informacje" class="bg-champagne-light">
+      <div class="section">
+        <h2 class="title text-center">Warto wiedzieć</h2>
+        <dl class="mt-12 grid gap-x-12 gap-y-10 md:grid-cols-2">
+          <div class="info">
+            <dt>
+              Kolory wesela
+            </dt>
+            <dd>
+              Wasz ubiór zupełnie <span class="emphasis">nie musi pasować</span> do kolorów przewodnich, ale jeśli ktoś
+              z Was jest zainteresowany, to planujemy użyć poniższych barw w dekoracjach i dodatkach:
+              <ul class="mt-4 flex gap-3" aria-label="Kolory przewodnie">
+                <li class="swatch bg-[#aebd9c]" title="szałwiowy">
+                  <span class="sr-only">szałwiowy</span>
+                </li>
+                <li class="swatch bg-[#f0dc8c]" title="maślany">
+                  <span class="sr-only">maślany</span>
+                </li>
+                <li class="swatch bg-[#e8c9bd]" title="pudrowy róż">
+                  <span class="sr-only">pudrowy róż</span>
+                </li>
+                <li class="swatch bg-[#b7c7d6]" title="błękit">
+                  <span class="sr-only">błękit</span>
+                </li>
+                <li class="swatch bg-[#8a7260]" title="brąz">
+                  <span class="sr-only">brąz</span>
+                </li>
+              </ul>
+            </dd>
+          </div>
+          <div class="info">
+            <dt>Nocleg</dt>
+            <dd>Niestety na miejscu nie będzie dostępnego noclegu. Jeśli go potrzebujecie,
+              <span class="emphasis">odezwijcie się do nas</span>, możliwe, że uda nam się coś zorganizować.
+            </dd>
+          </div>
+          <div class="info">
+            <dt>Prezenty</dt>
+            <dd>
+              Wasza obecność to dla nas największy prezent. Jeśli chcecie <span class="emphasis">podarować nam coś
+                więcej</span>, to przyjmiemy
+              zarówno prezenty tradycyjne, jak i pieniężne (najbardziej uniwersalne), według Waszego uznania.
+            </dd>
+          </div>
+          <div class="info">
+            <dt>Transport</dt>
+            <dd>
+              Nie planujemy zorganizowanego transportu, ale <span class="emphasis">jeśli ktoś potrzebuje
+                podwózki</span>, to prosimy o kontakt z nami
+              - postaramy się pomóc.
+            </dd>
+          </div>
+          <div class="info">
+            <dt>Kwiaty</dt>
+            <dd>
+              Jeśli chcielibyście podarować nam również <span class="emphasis">bukiet kwiatów</span>, może
+              w ich miejsce spodoba się Wam
+              któraś z poniższych propozycji:
+              <ul class="mt-2 list-disc space-y-2 pl-5">
+                <li>
+                  roślina doniczkowa
+                  <p class="option-description">będziemy o nią dbać, by nas cieszyła przez długi czas</p>
+                </li>
+                <li>
+                  butelka dobrego wina
+                  <p class="option-description">lub inny alkohol, który umili nam przyszłe wieczory
+                </li>
+                <li>
+                  herbata sypana
+                  <p class="option-description">do wspólnego delektowania się</p>
+                </li>
+              </ul>
+            </dd>
+          </div>
+          <div class="info">
+            <dt>Alkohol</dt>
+            <dd>
+              Na weselu będzie dostępny alkohol wyłącznie w postaci win, zarówno białych, jak i czerwonych. Nie
+              przewidujemy mocniejszych napojów i prosimy, abyście nie przynosili własnych. W razie wątpliwości
+              zadzwońcie do nas.
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== O NAS ===== -->
+    <section id="historia" class="section">
+      <div class="grid items-center gap-10 md:grid-cols-2">
+        <img src="assets/zdjecie.png" alt="Katarzyna i Michał" width="900" height="1200" loading="lazy"
+          class="rounded-[20%] shadow-md mx-auto w-full max-w-xs" />
+        <div>
+          <h2 class="title">Nasza historia</h2>
+          <dl class="mt-8 space-y-6">
             <div class="info">
-              <dt>Strój</dt>
+              <dt>[2019] Poznaliśmy się</dt>
+              <dd>W liceum. Chodziliśmy razem do klasy przez trzy lata.</dd>
+            </div>
+            <div class="info">
+              <dt>[2022] Zejszliśmy się</dt>
+              <dd>Po maturach. Oboje zdaliśmy.</dd>
+            </div>
+            <div class="info">
+              <dt>[2026] Zaręczyliśmy się</dt>
               <dd>
-                Elegancki, w pastelowych lub stonowanych kolorach. Biel zostawmy
-                pannie młodej.
-                <ul class="mt-4 flex gap-3" aria-label="Proponowane kolory">
-                  <li class="swatch bg-[#aebd9c]" title="szałwiowy">
-                    <span class="sr-only">szałwiowy</span>
-                  </li>
-                  <li class="swatch bg-[#f0dc8c]" title="maślany">
-                    <span class="sr-only">maślany</span>
-                  </li>
-                  <li class="swatch bg-[#e8c9bd]" title="pudrowy róż">
-                    <span class="sr-only">pudrowy róż</span>
-                  </li>
-                  <li class="swatch bg-[#b7c7d6]" title="błękit">
-                    <span class="sr-only">błękit</span>
-                  </li>
-                  <li class="swatch bg-[#8a7260]" title="brąz">
-                    <span class="sr-only">brąz</span>
-                  </li>
-                </ul>
+                Na wycieczce do Rzymu. Jak w filmie. Swoją drogą jeśli komuś podoba się pierścionek, możemy dać namiar
+                na jubilera.
               </dd>
-            </div>
-            <div class="info">
-              <dt>Prezenty</dt>
-              <dd>
-                Wasza obecność to dla nas najlepszy prezent. Jeśli chcecie nas
-                obdarować, ucieszy nas koperta na [cel, np. podróż poślubną].
-              </dd>
-            </div>
-            <div class="info">
-              <dt>Zamiast kwiatów</dt>
-              <dd>
-                Zamiast bukietów prosimy o [butelkę wina / książkę / karmę dla
-                schroniska] chyba butelkę wina.
-              </dd>
-            </div>
-            <div class="info">
-              <dt>Nocleg</dt>
-              <dd>Może. Nwm. Zrobić? Dajcie znać.</dd>
-            </div>
-            <div class="info">
-              <dt>Transport</dt>
-              <dd>Jak przy zepsutej toalecie - prosimy na własną rękę.</dd>
-            </div>
-            <div class="info">
-              <dt>Poprawiny</dt>
-              <dd>Nie ma poprawin nie przychodźcie.</dd>
             </div>
           </dl>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ===== O NAS ===== -->
-      <section id="historia" class="section">
-        <div class="grid items-center gap-10 md:grid-cols-2">
-          <!-- Zdjęcie: wrzuć plik do assets/ i podmień src (najlepiej pionowe, ok. 900x1200 px) -->
-          <img
-            src="assets/zdjecie.svg"
-            alt="Katarzyna i Michał"
-            width="900"
-            height="1200"
-            loading="lazy"
-            class="arch mx-auto w-full max-w-xs"
-          />
-          <div>
-            <h2 class="title">Nasza historia</h2>
-            <dl class="mt-8 space-y-6">
-              <div class="info">
-                <dt>[2019] Poznaliśmy się</dt>
-                <dd>[Gdzie i jak. Dwa zdania wystarczą.]</dd>
-              </div>
-              <div class="info">
-                <dt>[2022] Tu nwm co wpisać</dt>
-                <dd>[Nwm co tu]</dd>
-              </div>
-              <div class="info">
-                <dt>[2026] Zaręczyliśmy się</dt>
-                <dd>
-                  [Gdzie padło pytanie i co odpowiedziała Katarzyna. ciekawe
-                  dzięki za pomoc claude]
-                </dd>
-              </div>
-            </dl>
-          </div>
+    <!-- ===== PYTANIA ===== -->
+    <section id="pytania" class="section max-w-2xl">
+      <h2 class="title text-center">Częste pytania</h2>
+      <div class="mt-8">
+        <details class="faq" name="faq">
+          <summary>Czy mogę przyjść z osobą towarzyszącą?</summary>
+          <p>
+            Tak, jeśli jest wymieniona na zaproszeniu. W razie wątpliwości
+            zadzwoń do nas.
+          </p>
+        </details>
+        <details class="faq" name="faq">
+          <summary>Czy dzieci są zaproszone?</summary>
+          <p>Tak, jak najbardziej.</p>
+        </details>
+        <details class="faq" name="faq">
+          <summary>Czy można robić zdjęcia w kościele?</summary>
+          <p>
+            Prosimy, żeby w trakcie liturgii schować telefony. Zdjęcia zrobi
+            fotograf.
+          </p>
+        </details>
+        <details class="faq hidden" name="faq">
+          <summary>Gdzie wrzucić zdjęcia z wesela?</summary>
+          <p>Do wspólnego albumu: [link tu będzie].</p>
+        </details>
+        <details class="faq hidden" name="faq">
+          <summary>Co jeszcze poprawić na stronie?</summary>
+          <p>Dużo:
+          <ul class="mt-2 list-disc pl-5">
+            <li>Wszystko</li>
+            <li>Kolory zalecane (helpery po najechaniu)</li>
+            <li>Tę listę rozwijaną</li>
+            <li>Treść RSVP (formularz i animacje)</li>
+            <li>Zdjęcie w sekcji "O nas"</li>
+            <li>Ogólnie animacje do wszystkiego</li>
+            <li>Wywalić ten ryż dęty i napisać żeby pieniędzmi tez nie rzucali bo trzeba zbierać</li>
+            <li>Ciemny motyw</li>
+            <li>Plan dnia</li>
+          </ul>
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== KONTAKT ===== -->
+    <section id="kontakt" class="section text-center">
+      <h2 class="title">Macie pytania?</h2>
+      <div class="mt-8 grid gap-8 grid-cols-2">
+        <div>
+          <h3 class="font-serif text-xl italic">Katarzyna</h3>
+          <p class="text-sm text-taupe-400">panna młoda</p>
+          <a class="link" href="tel:+48792512047">+48 792 512 047</a>
         </div>
-      </section>
-
-      <!-- ===== PYTANIA ===== -->
-      <section id="pytania" class="section max-w-2xl">
-        <h2 class="title text-center">Częste pytania</h2>
-        <div class="mt-8">
-          <details class="faq" name="faq">
-            <summary>Czy mogę przyjść z osobą towarzyszącą?</summary>
-            <p>
-              Tak, jeśli jest wymieniona na zaproszeniu. W razie wątpliwości
-              zadzwoń do nas.
-            </p>
-          </details>
-          <details class="faq" name="faq">
-            <summary>Czy dzieci są zaproszone?</summary>
-            <p>Tak, jak najbardziej.</p>
-          </details>
-          <details class="faq" name="faq">
-            <summary>Czy można robić zdjęcia w kościele?</summary>
-            <p>
-              Prosimy, żeby w trakcie liturgii schować telefony. Zdjęcia zrobi
-              fotograf.
-            </p>
-          </details>
-          <details class="faq" name="faq">
-            <summary>Gdzie wrzucić zdjęcia z wesela?</summary>
-            <p>Do wspólnego albumu: [link tu będzie].</p>
-          </details>
-          <details class="faq" name="faq">
-            <summary>Co jeszcze poprawić na stronie?</summary>
-            <p>Dużo:
-              <ul class="mt-2 list-disc pl-5">
-                <li>Wszystko</li>
-                <li>Kolory zalecane (helpery po najechaniu)</li>
-                <li>Tę listę rozwijaną</li>
-                <li>Treść RSVP (formularz i animacje)</li>
-                <li>Zdjęcie w sekcji "O nas"</li>
-                <li>Ogólnie animacje do wszystkiego</li>
-                <li>Wywalić ten ryż dęty i napisać żeby pieniędzmi tez nie rzucali bo trzeba zbierać</li>
-                <li>Ciemny motyw</li>
-                <li>Plan dnia</li>
-              </ul>              
-            </p>
-          </details>
+        <div>
+          <h3 class="font-serif text-xl italic">Michał</h3>
+          <p class="text-sm text-taupe">pan młody</p>
+          <a class="link" href="tel:+48537544466">+48 537 544 466</a>
         </div>
-      </section>
+      </div>
+    </section>
+  </main>
 
-      <!-- ===== KONTAKT ===== -->
-      <section id="kontakt" class="section text-center">
-        <h2 class="title">Macie pytania?</h2>
-        <div class="mt-8 grid gap-8 grid-cols-2">
-          <div>
-            <h3 class="font-serif text-xl italic">Katarzyna</h3>
-            <p class="text-sm text-taupe-400">panna młoda</p>
-            <a class="link" href="tel:+48792512047">+48 792 512 047</a>
-          </div>
-          <div>
-            <h3 class="font-serif text-xl italic">Michał</h3>
-            <p class="text-sm text-taupe">pan młody</p>
-            <a class="link" href="tel:+48537544466">+48 537 544 466</a>
-          </div>
-        </div>
-      </section>
-    </main>
+  <footer class="bg-sage-light px-5 py-12 text-center">
+    <p class="font-serif text-3xl italic">Do zobaczenia!</p>
+    <p class="mt-2 text-taupe-soft">Katarzyna i Michał, 10.07.2027</p>
+  </footer>
 
-    <footer class="bg-sage-light px-5 py-12 text-center">
-      <p class="font-serif text-3xl italic">Do zobaczenia!</p>
-      <p class="mt-2 text-taupe-soft">Katarzyna i Michał, 10.07.2027</p>
-    </footer>
-
-    <svg class="hidden" aria-hidden="true">
-      <symbol id="galazka" viewBox="0 0 200 320">
+  <svg class="hidden" aria-hidden="true">
+    <symbol id="galazka" viewBox="0 0 200 320">
+      <path d="M100 318C92 240 118 170 96 100 88 70 96 40 112 8" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" />
+      <g fill="currentColor">
+        <path id="lisc" d="M0 0C14-18 40-20 56-8 40 10 14 14 0 0Z" transform="translate(101 272) rotate(-20)" />
+        <use href="#lisc" transform="translate(-2 -22) rotate(-3)" />
         <path
-          d="M100 318C92 240 118 170 96 100 88 70 96 40 112 8"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.5"
-          stroke-linecap="round"
-        />
-        <g fill="currentColor">
-          <path
-            id="lisc"
-            d="M0 0C14-18 40-20 56-8 40 10 14 14 0 0Z"
-            transform="translate(101 272) rotate(-20)"
-          />
-          <use href="#lisc" transform="translate(-2 -22) rotate(-3)" />
-          <path
-            d="M99 228C82 212 55 212 42 225c16 16 42 17 57 3ZM108 190c14-20 40-25 57-15-13 20-39 27-57 15ZM105 150c-18-14-45-11-56 3 17 14 43 13 56-3ZM100 112c10-22 33-32 52-25-9 22-32 33-52 25ZM94 85C78 68 53 66 40 77c14 17 39 21 54 8ZM98 50c3-22 21-36 40-35-2 22-19 37-40 35ZM112 8C98 6 86 15 84 29c15 2 27-7 28-21Z"
-          />
-        </g>
-      </symbol>
-    </svg>
-  </body>
+          d="M99 228C82 212 55 212 42 225c16 16 42 17 57 3ZM108 190c14-20 40-25 57-15-13 20-39 27-57 15ZM105 150c-18-14-45-11-56 3 17 14 43 13 56-3ZM100 112c10-22 33-32 52-25-9 22-32 33-52 25ZM94 85C78 68 53 66 40 77c14 17 39 21 54 8ZM98 50c3-22 21-36 40-35-2 22-19 37-40 35ZM112 8C98 6 86 15 84 29c15 2 27-7 28-21Z" />
+      </g>
+    </symbol>
+  </svg>
+</body>
+
 </html>
