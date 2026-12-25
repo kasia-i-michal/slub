@@ -156,13 +156,13 @@
           <time>14:30</time>
           <div>
             <h3>Msza i ślub</h3>
-            <p>Kościół pw. Miłosierdzia Bożego. Warto przyjść 15 minut wcześniej.</p>
+            <p>Warto przyjść 15 minut wcześniej.</p>
           </div>
         </li>
         <li>
           <time>~15:45</time>
           <div>
-            <h3>Życzenia przed kościołem</h3>
+            <h3>Zdjęcie i życzenia</h3>
             <p>Goście weselni będą mogli złożyć życzenia podczas przyjęcia.</p>
             <button type="button" id="grosz" class="hidden btn-outline mt-3" hidden>
               Rzuć groszem na próbę
@@ -180,14 +180,20 @@
           <time>--:--</time>
           <div>
             <h3>Powitanie chlebem i solą</h3>
-            <p>Toast za młodą parę i obiad.</p>
+            <p>Oraz toast za młodą parę.</p>
           </div>
         </li>
         <li>
           <time>--:--</time>
           <div>
             <h3>Obiad</h3>
-            <p>Po posiłku będzie czas na życzenia.</p>
+          </div>
+        </li>
+        <li>
+          <time>--:--</time>
+          <div>
+            <h3>Życzenia</h3>
+            <p>Po posiłku będzie czas na życzenia od gości.</p>
           </div>
         </li>
         <li>
@@ -201,14 +207,12 @@
           <time>--:--</time>
           <div>
             <h3>Tort weselny</h3>
-            <p>Na pewno będzie dobry.</p>
           </div>
         </li>
         <li>
           <time>~00:00</time>
           <div>
             <h3>Oczepiny</h3>
-            <p>Coś wymyślimy do tego czasu.</p>
           </div>
         </li>
         <li>
@@ -273,6 +277,7 @@
         <input type="hidden" name="_subject" value="Potwierdzenie przybycia na wesele" />
         <label class="block">
           <span class="label">Imię i nazwisko</span>
+          <span class="label text-xs opacity-70">Moźesz podać kilka; wpisz tu osoby wymienione w zaproszeniu.</span>
           <input class="field" type="text" name="imie_i_nazwisko" autocomplete="name" required />
         </label>
 
@@ -292,8 +297,7 @@
             <div class="space-y-6">
               <label class="block">
                 <span class="label mb-0">Osoby towarzyszące i dzieci</span>
-                <span class="label text-xs opacity-70">Podaj imiona i nazwiska, oddzielając przecinkiem. Jeśli macie
-                  zaproszenie imienne, wpisz pozostałe osoby.</span>
+                <span class="label text-xs opacity-70">Jeśli zaproszenie uwzględnia dodatkowe osoby bez podania imion, wpisz je tutaj.</span>
                 <input class="field" type="text" name="osoby_towarzyszace" />
               </label>
               <label class="block">
@@ -404,8 +408,8 @@
               Kolory wesela
             </dt>
             <dd>
-              Wasz ubiór zupełnie <span class="emphasis">nie musi pasować</span> do kolorów przewodnich, ale jeśli ktoś
-              z Was jest zainteresowany, to planujemy użyć poniższych barw w dekoracjach i dodatkach:
+              Wasz ubiór zupełnie <span class="emphasis">nie musi pasować</span> do kolorów przewodnich, ale jeśli kogoś 
+              to ciekawi, będziemy opierać się na:
               <ul class="mt-4 flex gap-3" aria-label="Kolory przewodnie">
                 <li class="swatch" tabindex="0" style="--swatch: #A3B5A4" data-color-name="Szałwia">
                   <span class="sr-only">Szałwia</span>
@@ -428,22 +432,21 @@
           <div class="info">
             <dt>Nocleg</dt>
             <dd>Niestety na miejscu nie będzie dostępnego noclegu. Jeśli go potrzebujecie,
-              <span class="emphasis">odezwijcie się do nas</span>, możliwe, że uda nam się coś zorganizować.
+              <span class="emphasis">odezwijcie się do nas</span>, postaramy się go zapewnić.
             </dd>
           </div>
           <div class="info">
             <dt>Prezenty</dt>
             <dd>
               Wasza obecność to dla nas największy prezent. Jeśli chcecie <span class="emphasis">podarować nam coś
-                więcej</span>, to przyjmiemy
-              zarówno prezenty tradycyjne, jak i pieniężne (najbardziej uniwersalne), według Waszego uznania.
+                więcej</span>, to ucieszą nas zarówno prezenty tradycyjne, jak i pieniądze na nasze wspólne wydatki.
             </dd>
           </div>
           <div class="info">
             <dt>Transport</dt>
             <dd>
               Nie planujemy zorganizowanego transportu, ale <span class="emphasis">jeśli ktoś potrzebuje
-                podwózki</span>, to prosimy o kontakt z nami
+                podwózki</span> na salę, to prosimy o kontakt z nami
               - postaramy się pomóc.
             </dd>
           </div>
@@ -472,7 +475,8 @@
           <div class="info">
             <dt>Alkohol</dt>
             <dd>
-              Na weselu będzie dostępny alkohol wyłącznie w postaci win, zarówno białych, jak i czerwonych. Nie
+              Na weselu będzie dostępny alkohol wyłącznie w postaci win, zarówno białych, jak i czerwonych (również 
+              bezalkoholowych). Nie
               przewidujemy mocniejszych napojów i prosimy, abyście nie przynosili własnych. W razie wątpliwości
               zadzwońcie do nas.
             </dd>
@@ -494,14 +498,13 @@
               <dd>W liceum. Chodziliśmy razem do klasy przez trzy lata.</dd>
             </div>
             <div class="info">
-              <dt>[2022] Zejszliśmy się</dt>
+              <dt>[2022] Zostaliśmy parą</dt>
               <dd>Po maturach. Oboje zdaliśmy.</dd>
             </div>
             <div class="info">
               <dt>[2026] Zaręczyliśmy się</dt>
               <dd>
-                Na wycieczce do Rzymu. Jak w filmie. Swoją drogą jeśli komuś podoba się pierścionek, możemy dać namiar
-                na jubilera.
+                Na wycieczce do Rzymu. Jak w filmie.
               </dd>
             </div>
           </dl>
@@ -513,7 +516,7 @@
     <section id="pytania" class="section max-w-2xl">
       <h2 class="title text-center">Częste pytania</h2>
       <div class="mt-8">
-        <details class="faq">
+        <details class="faq hidden">
           <summary>Czy mogę przyjść z osobą towarzyszącą?</summary>
           <div class="faq-answer">
             <p>Tak, jeśli jest wymieniona na zaproszeniu. W razie wątpliwości zadzwoń do nas.</p>
@@ -531,10 +534,10 @@
             <p>Prosimy, żeby w trakcie liturgii schować telefony. Zdjęcia zrobi fotograf.</p>
           </div>
         </details>
-        <details class="faq hidden">
+        <details class="faq">
           <summary>Gdzie wrzucić zdjęcia z wesela?</summary>
           <div class="faq-answer">
-            <p>Do wspólnego albumu: [link tu będzie].</p>
+            <p>Będziemy mieli wspólny album, udostępnimy Wam go tutaj za jakiś czas.</p>
           </div>
         </details>
         <details class="faq hidden">
@@ -568,7 +571,7 @@
         </div>
         <div>
           <h3 class="font-serif text-xl italic">Michał</h3>
-          <p class="text-sm text-taupe">pan młody</p>
+          <p class="text-sm text-taupe-400">pan młody</p>
           <a class="link" href="tel:+48537544466">+48 537 544 466</a>
         </div>
       </div>
