@@ -1,3 +1,12 @@
+// Bezpośrednie dodanie wydarzenia do kalendarza systemowego na iPhone/macOS.
+const calendarLink = document.getElementById('dodaj-do-kalendarza');
+if (calendarLink && /iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+  const calendarUrl = new URL('assets/slub.ics', window.location.href);
+  calendarLink.href = `webcal://${calendarUrl.host}${calendarUrl.pathname}${calendarUrl.search}`;
+  calendarLink.removeAttribute('target');
+  calendarLink.removeAttribute('rel');
+}
+
 // Odliczanie (data jest w index.html, atrybut data-date)
 const box = document.getElementById('odliczanie');
 const target = box ? new Date(box.dataset.date) : null;
